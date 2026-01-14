@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Komentar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            padding: 40px;
+        }
+
+        .form-container {
+            width: 350px;
+            background: white;
+            padding: 20px 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: vertical;
+            height: 80px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            width: 100%;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Form Komentar</h2>
+        <form>
+            <label>NIM</label>
+            <input type="text" name="nim" placeholder="Masukkan NIM">
+            <label>Nama Lengkap</label>
+            <input type="text" name="nama" placeholder="Masukkan Nama">
+            <label>No. Hp</label>
+            <input type="text" name="hp" placeholder="Masukkan No HP"> 
+            <label>Isi Komentar</label>
+            <textarea placeholder="Tulis komentar..."></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+    </div>
+</body>
+</html>
